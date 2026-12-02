@@ -1,0 +1,49 @@
+# --- Advent of Code Specific ---
+# Ignore puzzle inputs (per AoC creator's request)
+**/input.txt
+**/input*.txt
+inputs/
+*.in
+
+# --- Java ---
+*.class
+*.log
+*.ctxt
+.mtj.tmp/
+*.jar
+*.war
+*.nar
+*.ear
+*.zip
+*.tar.gz
+*.rar
+hs_err_pid*
+replay_pid*
+
+# --- Build Tools (Maven & Gradle) ---
+target/
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# --- IDEs & Editors ---
+# IntelliJ IDEA
+.idea/
+/.run/
+*.iml
+*.iws
+*.ipr
+out/
+
+# Eclipse
+.settings/
+.classpath
+.project
+bin/
+
+# VS Code
+.vscode/
+
+# --- OS Files ---
+.DS_Store
+Thumbs.db
